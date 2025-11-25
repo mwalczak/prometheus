@@ -1,0 +1,13 @@
+{
+    "name": "demo/prometheus-php",
+    "description": "PHP Prometheus metrics demo",
+    "require": {
+        "php": "^8.2",
+        "promphp/prometheus_client_php": "^2.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
